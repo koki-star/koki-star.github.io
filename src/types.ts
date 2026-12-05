@@ -55,7 +55,7 @@ export interface Profile {
   linkedin: { href: string; display: string }
   github: { href: string; display: string }
   location: string
-  resume: { href: string; fileName: string; label: string; text: string }
+  resume: { href: string; fileName: string; text: string }
   photo: { jpg: string; webp: string; alt: string; width: number; height: number }
   contactLead: string
   /** The email address is stored in encoded parts and built at runtime. */

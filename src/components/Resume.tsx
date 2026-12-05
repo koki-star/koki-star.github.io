@@ -11,7 +11,6 @@ export function Resume() {
       <div className="section-body">
         <div ref={ref} className={`resume-card ${revealClass}`}>
           <div>
-            <p className="label">{profile.resume.label}</p>
             <p className="resume-text">{profile.resume.text}</p>
           </div>
           <div className="resume-actions">

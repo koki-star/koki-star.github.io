@@ -27,7 +27,6 @@ export const profile: Profile = {
   resume: {
     href: `${base}Kokob-Haile-Resume.pdf`,
     fileName: 'Kokob-Haile-Resume.pdf',
-    label: 'PDF · 1 page',
     text: 'One page with my education, open-source work and projects. PDF, updated November 2026.',
   },
   photo: {
